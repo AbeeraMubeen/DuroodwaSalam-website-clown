@@ -1,0 +1,238 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+
+}
+body{
+      font-size: 16px; /* Base font size */
+      font-family: Arial, sans-serif;
+}
+.nav-bar {
+    /* border: 2px solid seagreen; */
+  display: flex;
+  align-items: center;        /* vertical center */
+  justify-content: space-between;
+  height: 70px;               /* FIXED NAV HEIGHT */
+  padding: 0 40px;
+  background: white;
+}
+.nav-logo{
+color: #6e010d;
+    display: flex;
+    gap: 3px;
+    justify-content: center;
+    align-items: center;
+}
+.nav-links a{
+    color: #5d524b;
+}
+.nav-links a:hover{
+   background-color: peachpuff;
+}
+.logo-img {
+/* border: 2px solid red; */
+  height: 70px;
+  width: auto;
+}
+.sr-only{
+    /* border: 2px solid blue; */
+    text-align: center;
+    padding: 5px;
+    font-weight: bold;
+}
+.nav-links{
+    /* border: 2px solid magenta; */
+    display: flex;
+    gap: 20px;
+}
+.nav-links a{
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+}
+/* hero */
+.hero{
+    text-align: center;
+    /* border: 2px solid black; */
+    height: 100vh;
+    background: #fef9ed;
+}
+.hero-img{
+    width: 110px;
+
+}
+.hero-h1{
+color: #6e010d;
+    /* font-size: 3rem; */
+  font-size: 3em;
+    line-height: 2;
+}
+.hero-p1{
+    color: #5d524b;
+     font-size: 1.3em;
+      /* font-size: 2rem; */
+     line-height: 2.4;
+}
+.hero-p2{
+    color: #6e010d;
+      font-size: 1.6em;
+     line-height: 2.4;
+}
+.hero-p3{
+    /* border: 2px solid yellow; */
+    columns: #5d524b;
+    font-size: 1.2rem;
+    line-height: 2.4;
+
+}
+.hero-content{
+    /* border: 2px solid yellow; */
+    height: 100%;
+    padding: 40px;
+}
+.hero-btn{
+
+    padding: 13px 32px;
+    background: #6e010d;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    line-height: 3.5;
+
+}
+/* cards section */
+.card-content{
+    /* border: 2px solid maroon; */
+    text-align: center;
+margin: 60px;
+}
+.card-content h2{
+font-size: 2em;
+line-height: 2.5;
+color: #6e010d;
+}
+.card-content p{
+font-size: 18px;
+
+color: #5d524b;
+}
+.cards{
+    /* border: 2px solid yellow; */
+    display: flex;
+    gap: 30px;
+     display: grid;
+  grid-template-columns: auto auto auto;
+}
+.card-sec{
+    /* border: 2px solid orange; */
+    height: 100vh;
+    background-color: white;
+}
+.card-text{
+    font-size: 18px;
+    line-height: 1.5;
+}
+.card-btn{
+    color: #6e010d;
+    line-height: 2;
+    font-weight: 600;
+}
+
+/* footer */
+/* Footer Container */
+.footer {
+  background-color: #6e010d; /* dark background */
+  color: #fff;             /* white text */
+  font-family: Arial, sans-serif;
+  padding: 40px 20px 20px;
+}
+
+/* Flex container for all sections */
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+  flex-wrap: wrap;          /* allows wrapping on small screens */
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Individual sections */
+.footer-section {
+  flex: 1;
+  min-width: 220px;         /* prevents sections from shrinking too much */
+  padding: 10px;
+}
+
+/* Headings */
+.footer-heading {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.footer-subheading {
+  font-size: 1.2rem;
+  margin-top: 1rem;
+}
+
+/* Paragraphs */
+.footer-text,
+.arabic-text,
+.footer-email {
+  line-height: 1.6;
+  margin-bottom: 0.5rem;
+}
+
+/* Email link */
+.footer-email {
+  color: #fff;
+  text-decoration: none;
+}
+
+.footer-email:hover {
+  text-decoration: underline;
+}
+
+/* Lists */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  margin-bottom: 0.5rem;
+}
+
+ul li a {
+  color: #fff;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  text-decoration: underline;
+}
+
+/* Social links */
+.social-links a {
+  display: inline-block;
+  margin-right: 10px;
+  font-size: 1.2rem;
+  color: #fff;
+  text-decoration: none;
+}
+
+.social-links a:hover {
+  color: #0a84ff; /* hover color */
+}
+
+/* Footer Bottom */
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  border-top: 1px solid #555;
+  padding-top: 10px;
+  font-size: 0.9rem;
+}
